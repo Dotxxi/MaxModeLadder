@@ -1,0 +1,23 @@
+﻿Max Mode Ladder
+Copyright (c) 2026 Dotxxi. All rights reserved.
+
+You may download and use this app for free, for personal, non-commercial use.
+
+Without written permission from the author, you may not:
+- modify the app or distribute modified versions of it;
+- decompile or reverse engineer it, except where the law allows it;
+- sell it, re-upload it or present it as your own work.
+
+You may share links to the author's official download page.
+
+These terms do not cover:
+- the third-party libraries listed in THIRD-PARTY.txt, which keep their own
+  licenses;
+- the list data, which comes from https://fnafmml.com and belongs to its
+  respective owners.
+
+This app is an unofficial fan project. It is not affiliated with or endorsed by
+the creators of Five Nights at Freddy's.
+
+THE APP IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. THE AUTHOR IS NOT
+LIABLE FOR ANY DAMAGE ARISING FROM ITS USE, TO THE EXTENT PERMITTED BY LAW.
